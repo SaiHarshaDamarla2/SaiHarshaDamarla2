@@ -1,5 +1,5 @@
 
-## Hi, I'm <Your Name> 👋
+## Hi 👋, I'm Sai Harsha Damarla 
 
 💻 Integrated M.Tech Software Engineering | 🎓 Vellore Institute Of Technology, Amaravati | 
 🧩 Competent in Java Programming|🚀 Web Developer | 💡 Tech Enthusiast
@@ -16,9 +16,4 @@
 - 🎧 Podcast Streaming Platform (MERN Stack)
 - 🧍 Real-Time Posture Correction System (MediaPipe Pose)
 
-### 🌐 Connect with Me
-- LinkedIn: https://linkedin.com/in/yourprofile
-- GitHub: https://github.com/yourusername
-- Portfolio: https://yourportfolio.com
-- Resume: (your resume link)
 
